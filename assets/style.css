@@ -1,0 +1,137 @@
+/* ---------------------------------------------------------
+   Customer Churn Predictor — custom theme
+   Overrides default Streamlit chrome for a modern internal-
+   SaaS look (inspired by Linear / Stripe Dashboard / Notion).
+--------------------------------------------------------- */
+
+:root {
+    --cc-bg: #0b0e14;
+    --cc-surface: #131722;
+    --cc-surface-light: #1a1f2e;
+    --cc-border: rgba(255, 255, 255, 0.08);
+    --cc-text: #e6e8eb;
+    --cc-text-dim: #8b93a3;
+    --cc-accent: #6366f1;
+    --cc-accent-light: #818cf8;
+    --cc-danger: #ef4444;
+    --cc-warning: #f59e0b;
+    --cc-success: #22c55e;
+    --cc-radius: 14px;
+}
+
+.stApp {
+    background: var(--cc-bg);
+    color: var(--cc-text);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: var(--cc-surface);
+    border-right: 1px solid var(--cc-border);
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-weight: 650;
+    letter-spacing: -0.02em;
+}
+
+/* --- KPI / metric cards ------------------------------------------ */
+.cc-card {
+    background: linear-gradient(160deg, var(--cc-surface-light), var(--cc-surface));
+    border: 1px solid var(--cc-border);
+    border-radius: var(--cc-radius);
+    padding: 20px 22px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.cc-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(99, 102, 241, 0.4);
+}
+.cc-card-label {
+    font-size: 0.78rem;
+    color: var(--cc-text-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+}
+.cc-card-value {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--cc-text);
+}
+.cc-card-sub {
+    font-size: 0.82rem;
+    color: var(--cc-text-dim);
+    margin-top: 4px;
+}
+
+/* --- Risk badges --------------------------------------------------- */
+.cc-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+.cc-badge-high   { background: rgba(239, 68, 68, 0.15);  color: #f87171; }
+.cc-badge-medium { background: rgba(245, 158, 11, 0.15); color: #fbbf24; }
+.cc-badge-low    { background: rgba(34, 197, 94, 0.15);  color: #4ade80; }
+
+/* --- Glass panel (AI insight panel, customer profile header) ------- */
+.cc-glass {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--cc-border);
+    border-radius: var(--cc-radius);
+    padding: 22px 24px;
+}
+
+/* --- Reason / recommendation list ---------------------------------- */
+.cc-reason {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--cc-border);
+    font-size: 0.92rem;
+}
+.cc-reason:last-child { border-bottom: none; }
+.cc-reason-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--cc-danger);
+    margin-top: 7px; flex-shrink: 0;
+}
+.cc-action {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: var(--cc-surface-light);
+    border: 1px solid var(--cc-border);
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 10px;
+    border: 1px solid var(--cc-border);
+    background: var(--cc-accent);
+    color: white;
+    font-weight: 600;
+}
+.stButton > button:hover {
+    background: var(--cc-accent-light);
+    border-color: var(--cc-accent-light);
+}
+
+/* Dataframe / table polish */
+[data-testid="stDataFrame"] {
+    border-radius: var(--cc-radius);
+    overflow: hidden;
+    border: 1px solid var(--cc-border);
+}

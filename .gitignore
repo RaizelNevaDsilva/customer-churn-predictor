@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Conda environments
+.conda/
+conda-meta/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/cache/
+
+# Python caches
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

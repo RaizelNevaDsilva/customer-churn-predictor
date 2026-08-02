@@ -1,0 +1,17 @@
+{
+  "baseline_logistic_regression": {
+    "roc_auc": 0.8569,
+    "precision_at_75": 0.8933,
+    "recall_at_75": 0.3367
+  },
+  "final_lightgbm": {
+    "roc_auc": 0.8503,
+    "precision_at_75": 0.9333,
+    "recall_at_75": 0.3518
+  },
+  "train_rows": 2080,
+  "test_rows": 520,
+  "test_period_start": "2024-06-13",
+  "test_period_end": "2024-12-14",
+  "base_churn_rate": 0.3835
+}
