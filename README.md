@@ -6,8 +6,7 @@ A B2B SaaS Customer Health dashboard that predicts which active accounts are lik
 
 # 🚀 Live Demo
 
-**Streamlit App:**  
-https://customer-churn-predictor-mvedya2ozmuat32z84zzqr.streamlit.app/
+🌐 [Open the App](https://customer-churn-predictor-mvedya2ozmuat32z84zzqr.streamlit.app/)
 
 
 ---
